@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+checkin.log
+checkin.log.*
+signin.log
+signin.log.*
+alert-state.json
+.venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+tests/
+release/
